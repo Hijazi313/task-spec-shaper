@@ -1,0 +1,9 @@
+{
+  "name": "task-spec-shaper",
+  "version": "1.2.1",
+  "description": "Refine feature, bug, and discovery tasks without inventing requirements.",
+  "author": {
+    "name": "Muhammad Hamza",
+    "email": "imhamzaa313@gmail.com"
+  }
+}
