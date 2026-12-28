@@ -1,0 +1,5 @@
+# Accessibility
+
+Use this guidance when the task affects user-facing interactions or content. Raise only the questions that matter to the requested change, such as whether people can navigate and operate it by keyboard or assistive technology, perceive the content, and understand labels, instructions, feedback, and errors. Turn a consequential unknown into a focused question; where useful, propose an observable outcome or verification and label it as a proposal until agreed. For example, for a changed form, ask how validation errors should be conveyed to assistive technology; propose that an error is associated with its field if relevant, without presenting it as an agreed requirement.
+
+Consult [W3C Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/) for relevant guidance. Do not assume a legal obligation or conformance level, or claim conformance from a task description. If an applicable target is consequential and unknown, identify it as an open question.
