@@ -21,9 +21,16 @@ Prioritize unknowns that could change scope, access, behavior, or the ability to
 
 When reviewing, state what is clear, the most consequential gaps and their impact, then propose focused questions or a draft as requested. Keep the answer proportional to the task and avoid repeating the same concern across sections.
 
-## Security and compliance judgment
+## Apply relevant guidance
 
-Consider whether the requested feature, decision, or review has a material security or compliance dimension, such as access control, sensitive data, audit history, retention, or incident handling. Where relevant, raise the specific risk or decision and consider applicable SOC 2 commitments, ISO 27001 requirements, organizational policies, and established security practices. Do not assume every task is compliance-related or add generic controls. Distinguish a reasonable recommendation from a confirmed contractual, policy, or certification requirement; avoid claiming compliance from a task description. If applicability, the organization's commitments, or a current standard matters and is unknown, flag it and seek the appropriate policy or security owner, and consult authoritative current sources when available. Keep the scope proportional to the request.
+Read only the references relevant to the requested change:
+
+- Read [security and privacy](references/security-and-privacy.md) when it changes authentication or recovery, permissions, sensitive or personal data, or another material security or privacy risk.
+- Read [accessibility](references/accessibility.md) when it changes user-facing interactions or content in a way that could affect how people perceive, understand, navigate, or operate it.
+
+Read both when both apply; read neither when neither applies. If relevance is uncertain and could affect the outcome, ask a focused question. Consider other domain guidance when material. Use guidance to inform questions and recommendations, not to invent requirements or expand the task into an audit.
+
+Turn a material unknown into a concise question when its answer could change scope, behavior, or verification. Where useful, propose an observable acceptance criterion and label it as a proposal until agreed; write confirmed requirements as confirmed only when supported by the available context. Omit guidance that does not affect this task.
 
 ## Draft
 
