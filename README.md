@@ -1,31 +1,14 @@
-# Task Spec Shaper
+# Task Spec Shaper has moved
 
-An AI skill that helps product, customer-success, and engineering teams turn rough requests into clear feature, bug, and discovery tasks. It surfaces important unknowns without inventing requirements and applies security or compliance considerations when relevant.
+Development continues in [Hijazi Engineering](https://github.com/Hijazi313/product-feature-planning). This repository retains the standalone 1.2.1 release and its history. Please use the [main repository](https://github.com/Hijazi313/product-feature-planning/issues) for issues and contributions.
 
-## Example
+## Install the current version
 
-**Input:** “Invited users shouldn't need a password from an administrator.”
+Follow the [installation guide](https://github.com/Hijazi313/product-feature-planning#install) for `product-engineering@hijazi-engineering`. It includes two independent skills.
 
-**Refined outcome:** An invited user receives a link and sets their own password.
+- [Task Spec Shaper](https://github.com/Hijazi313/product-feature-planning/tree/main/plugins/product-engineering/skills/task-spec-shaper) drafts, reviews and splits engineering tasks.
+- [Product Feature Planning](https://github.com/Hijazi313/product-feature-planning/tree/main/plugins/product-engineering/skills/product-feature-planning) recommends product behavior and evaluates business rules.
 
-**Open questions:** What happens if the invitee already has an account? How long does the link remain valid? The assistant should not invent answers or update an issue tracker without a request.
+For a standalone installation, copy the complete Task Spec Shaper folder and the [MIT license](https://github.com/Hijazi313/product-feature-planning/blob/main/LICENSE). Preserve any local edits before replacing an older copy. Disable duplicate installations so the client sees only one version.
 
-## When to use
-
-Use it to explore a request, improve a vague ticket, or write a bug report. For broad product strategy or a full PRD, use a workflow designed for that purpose.
-
-## Install and use
-
-**Claude Code:** Copy this directory to `~/.claude/skills/task-spec-shaper/` so `SKILL.md` and `references/` sit inside it. Use `/task-spec-shaper` followed by your request.
-
-**Claude web or desktop:** Upload the separately packaged plugin ZIP through Plugins → Add → Upload plugin. Enable it and ask Claude to use Task Spec Shaper.
-
-**ChatGPT:** Attach `SKILL.md` and `references/task-templates.md` to a conversation, or add both to a project. Ask ChatGPT to follow the skill instructions. This is an instruction file, not an automatic ChatGPT skill installation.
-
-Example: “Use Task Spec Shaper to review this request, ask the most important missing questions, and draft a task: [request].”
-
-Review the result and confirm outstanding product decisions before delivery. The skill does not certify compliance with SOC 2, ISO 27001, or any other standard.
-
-## Author
-
-Muhammad Hamza — imhamzaa313@gmail.com
+[Original installation notes](https://github.com/Hijazi313/task-spec-shaper/blob/5ede985742128d4d14ef5b007652f6222772af66/README.md)
